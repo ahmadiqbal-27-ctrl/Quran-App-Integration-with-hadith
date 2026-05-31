@@ -1,0 +1,6 @@
+{
+  "name": "Quran App",
+  "description": "A complete Quran application with Kanzul Iman translations (Urdu/English), high-quality audio recitations by world-renowned Qaris, Surah & Juz indexes, and authentic verse-related Hadiths from Sahih al-Bukhari and Sahih al-Muslim.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
